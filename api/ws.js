@@ -17,7 +17,7 @@ export default async function handler(req) {
     }
 
     return fetch(
-        'https://YOUR_WORKER.workers.dev',
+        'https://old-snow-797a.hosseind600.workers.dev',
         req
     )
 }
